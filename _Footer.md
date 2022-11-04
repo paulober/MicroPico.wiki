@@ -1,0 +1,1 @@
+Pico-W-Go's main developer is not a native English speaker. Feel free to create an issue if you spot a grammar or style error in the wiki.
