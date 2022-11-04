@@ -31,7 +31,7 @@ Required additional Visual Studio Code extensions:
 ### Platform specific notes:
 - [Raspberry Pi 4b and 400](https://github.com/paulober/Pico-W-Go/wiki/RaspberryPi-4b-400)
 - [Linux](https://github.com/paulober/Pico-W-Go/wiki/Linux)
-- [Windows 10/11](https://github.com/paulober/Pico-W-Go/wiki/Windows-10-11)
+- [Windows 10/11](https://github.com/paulober/Pico-W-Go/wiki/Windows-10-or-11)
 
 ***
 
