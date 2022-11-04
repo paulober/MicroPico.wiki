@@ -3,7 +3,7 @@ Pico-W-Go is a Visual Studio code extension designed to simplify and speed up th
 
 ***
 
-**Features:**
+### Features:
 * Autocompletion data for Pylance and the Python extension as well as docs for MicroPython modules which are present on the Pico W
 * A VS code terminal implementation for the MicroPython REPL on the board for easy communication with the Pico (W)
 * The ability to upload and run projects or individual files to the board
@@ -15,7 +15,7 @@ Pico-W-Go is a Visual Studio code extension designed to simplify and speed up th
 
 _Information about supported platforms and environments_ can be found [here](https://serialport.io/docs/guide-platform-support).
 
-**Additional requirements:**
+### Additional requirements:
 * [MicroPython firmware](https://micropython.org/download) flashed onto the Raspberry Pi Pico (W):
     - See [raspberry pi docs](https://www.raspberrypi.com/documentation/microcontrollers/micropython.html#drag-and-drop-micropython) for help.
 
@@ -28,7 +28,7 @@ Required additional Visual Studio Code extensions:
 
 ***
 
-**Platform specific notes:**
+### Platform specific notes:
 - [Raspberry Pi 4b and 400](https://github.com/paulober/Pico-W-Go/wiki/RaspberryPi-4b-400)
 - [Linux](https://github.com/paulober/Pico-W-Go/wiki/Linux)
 - [Windows 10/11](https://github.com/paulober/Pico-W-Go/wiki/Windows-10-11)
