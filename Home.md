@@ -35,6 +35,7 @@ Required additional Visual Studio Code extensions:
 
 ***
 
+- [Getting started](https://github.com/paulober/Pico-W-Go/wiki/Getting-started)
 - [Changelog](https://github.com/paulober/Pico-W-Go/blob/main/CHANGELOG.md)
 - [Known issues](https://github.com/paulober/Pico-W-Go/blob/main/CHANGELOG.md#known-issues)
 - [Planed features](https://github.com/paulober/Pico-W-Go/blob/main/CHANGELOG.md#unreleased)
