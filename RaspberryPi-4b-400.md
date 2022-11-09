@@ -1,2 +1,0 @@
-## RaspberryPi-4b-400 instructions
-If you plan to use this extension on a Raspberry Pi 4b or Raspberry Pi 400 you have to use a 64-bit operating system like [Raspberry Pi OS (64-bit)](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/) to be able to install the extension from the marketplace.
