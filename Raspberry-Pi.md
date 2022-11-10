@@ -1,4 +1,3 @@
-# Raspberry Pi additional instructions
 [Raspberry Pi OS (64-bit)](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/) is recommended and all boards officialy supported by the OS can run the extension. The 32-bit OS can also run the extension but not on all by the OS officialy supported boards -> see compatibility table.
 
 ## Compatibility table
