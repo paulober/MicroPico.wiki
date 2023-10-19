@@ -4,6 +4,7 @@
 
 | Raspberry Pi board             | RbPi OS 64-bit     | RbPi OS 32-bit     |
 | ------------------------------ | :----------------: | :----------------: |
+| 5                              | :white_check_mark: | :white_check_mark: |
 | 4B / CM4 / 400                 | :white_check_mark: | :white_check_mark: |
 | Zero 2 W                       | :white_check_mark: | :white_check_mark: |
 | 3B+ / 3A+ / CM3+               | :white_check_mark: | :white_check_mark: |
