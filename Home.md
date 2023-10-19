@@ -4,7 +4,7 @@ Pico-W-Go is a Visual Studio code extension designed to simplify and speed up th
 ***
 
 ### Features:
-* Autocompletion data for Pylance and the Python extension as well as docs for MicroPython modules which are present on the Pico W
+* Auto-completion data for Pylance and the Python extension as well as docs for MicroPython modules which are present on the Pico W
 * A VS code terminal implementation for the MicroPython REPL on the board for easy communication with the Pico (W)
 * The ability to upload and run projects or individual files to the board
 * An integrated pinout map for the Pico(-H) and Pico-W(H) boards
