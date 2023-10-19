@@ -9,7 +9,7 @@ Pico-W-Go is a Visual Studio code extension designed to simplify and speed up th
 * The ability to upload and run projects or individual files to the board
 * An integrated pinout map for the Pico(-H) and Pico-W(H) boards
 * Additional commands integrated in Visual Studio Code to address and control the Pico boards
-* An integrated virtual workspace / filesystem provider to directly edit on the Pico or as a fast and simple way to manage files on the Pico.
+* An integrated virtual workspace / filesystem provider to directly edit on the Pico or as a fast and simple way to manage files on the Pico
 
 ***
 
