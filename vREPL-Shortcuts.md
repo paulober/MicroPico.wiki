@@ -1,6 +1,6 @@
 ## The vREPL Commands/Shortcuts
 
-These commands can be executed in the vREPL terminal panel.
+These commands/shortcuts can be executed in the vREPL terminal panel.
 
 - **.help** Show a list of available commands
 - **.cls**/**.clear** Clear screen and prompt
