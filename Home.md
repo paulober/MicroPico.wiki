@@ -1,5 +1,5 @@
-### What's Pico-W-Go?
-Pico-W-Go is a Visual Studio code extension designed to simplify and speed up the development of MicroPython projects for the Raspberry Pi Pico and Pico W boards.
+### What's MicroPico?
+MicroPico is a Visual Studio Code extension designed to simplify and speed up the development of MicroPython projects for the Raspberry Pi Pico and Pico W boards.
 
 ***
 
@@ -10,6 +10,7 @@ Pico-W-Go is a Visual Studio code extension designed to simplify and speed up th
 * An integrated pinout map for the Pico(-H) and Pico-W(H) boards
 * Additional commands integrated in Visual Studio Code to address and control the Pico boards
 * An integrated virtual workspace / filesystem provider to directly edit on the Pico or as a fast and simple way to manage files on the Pico
+* Switch between auto-completion and IntelliSense for MicroPython ports RPi Pico, RPi Pico (W) and ESP32 _(requires pip installed an in PATH)_
 
 ***
 
@@ -32,13 +33,14 @@ Required additional Visual Studio Code extensions:
 ***
 
 ### Platform specific notes:
-- [Raspberry Pi](https://github.com/paulober/Pico-W-Go/wiki/Raspberry-Pi)
-- [Linux](https://github.com/paulober/Pico-W-Go/wiki/Linux)
-- [Windows 10/11](https://github.com/paulober/Pico-W-Go/wiki/Windows-10-or-11)
+- [Raspberry Pi](https://github.com/paulober/MicroPico/wiki/Raspberry-Pi)
+- [Linux](https://github.com/paulober/MicroPico/wiki/Linux)
+- [Windows 10/11](https://github.com/paulober/MicroPico/wiki/Windows-10-or-11)
 
 ***
 
-- [Getting started](https://github.com/paulober/Pico-W-Go/wiki/Getting-started)
-- [Changelog](https://github.com/paulober/Pico-W-Go/blob/main/CHANGELOG.md)
-- [Known issues](https://github.com/paulober/Pico-W-Go/blob/main/CHANGELOG.md#known-issues)
-- [Planed features](https://github.com/paulober/Pico-W-Go/blob/main/CHANGELOG.md#unreleased)
+- [Getting started](https://github.com/paulober/MicroPico/wiki/Getting-started)
+- [vREPL Commands/Shortcuts](https://github.com/paulober/MicroPico/wiki/vREPL-Shortcuts)
+- [Changelog](https://github.com/paulober/MicroPico/blob/main/CHANGELOG.md)
+- [Known issues](https://github.com/paulober/MicroPico/blob/main/CHANGELOG.md#known-issues)
+- [Planed features](https://github.com/paulober/MicroPico/blob/main/CHANGELOG.md#unreleased)
